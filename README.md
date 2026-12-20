@@ -8,7 +8,7 @@
 ## 📊 Aspiring Data SCIENTIST | DATA ENGINEER | AI & ML ENGINEER  
 
 Welcome to my GitHub profile!  
-I am an aspiring **Data Analyst and Business Intelligence professional** with a strong foundation in **Computer Science Engineering (AI & ML)** from **Osmania University (Class of 2025)**.
+
 
 I am passionate about:
 - Turning raw data into meaningful insights  
@@ -38,9 +38,6 @@ Key Areas of Study:
 
 ## 💼 Experience
 
-### 📌 Data Science & Analytics Intern — *Zidio Development*  
-During my internship, I worked on real-world datasets and business-driven analytical problems.  
-My responsibilities included:
 
 - Data cleaning and preprocessing  
 - Exploratory Data Analysis (EDA)  
@@ -178,14 +175,7 @@ Worked on data validation and analysis support for deepfake detection models.
 - Microsoft SQL Certification  
 - JPMorgan Chase Virtual Internship – Quantitative Research / Research Analyst  
 
-## 🎯 Career Objective
 
-To begin my career as a **Data Analyst / Business Intelligence Analyst**, where I can:
-- Apply analytical skills to business problems  
-- Work with real-world data  
-- Create impactful dashboards and reports  
-- Support decision-making with insights  
-- Grow into an expert analytics professional  
 
 ---
 
