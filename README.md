@@ -5,7 +5,7 @@
 
 # 👋 Hi, I’m Abdul Wahaab Baig
 
-## 📊 Aspiring Data Analyst | Business Intelligence Enthusiast | AI & ML Graduate  
+## 📊 Aspiring Data SCIENTIST | DATA ENGINEER | AI & ML ENGINEER  
 
 Welcome to my GitHub profile!  
 I am an aspiring **Data Analyst and Business Intelligence professional** with a strong foundation in **Computer Science Engineering (AI & ML)** from **Osmania University (Class of 2025)**.
